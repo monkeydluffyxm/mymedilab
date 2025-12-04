@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medilab.html</title>
+    <link rel="stylesheet" href="../../../Frameworks & etc/boostrap_5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../Frameworks & etc/fontawesome/css/all.min.css">
+    <style>
+        body{
+            margin:0;
+            color:#092125;
+        }
+
+        .btn:hover{
+            background-color:blue !important;
+        }
+
+        .sub-width{
+            width:84%;
+            margin:auto;
+        }
+
+        .flex{
+            display:flex;
+            justify-content:space-between;
+            font-size:14.5px;
+            padding:8px 14px;
+        }
+
+        .headboy{
+            position:sticky; 
+            top:0; 
+            z-index:5; 
+            background-color:white;
+            box-shadow:0 1px 12px rgba(0,0,0,0.1);
+        }
+
+        a{
+            text-decoration:none;
+            color:#092125 !important;
+        }
+
+        a:hover{
+            color:blue !important;
+        }
+
+        .sp1{
+            padding-bottom:7px;
+            margin:0 0 0 0;
+            text-transform:capitalize;
+            position:relative;
+        }
+
+        .sp1:hover, .sp1:active{
+            border-bottom:2px solid blue !important;
+        }
+
+        .fx-img{
+            position:fixed;
+            top:70px;
+            z-index:-5;
+            width:100%;
+            height:1000px;
+        }
+
+        .ex{
+            margin-top:70px;
+        }
+
+        .welc{
+            font-size:50px;
+        }
+
+        .welc2{
+            font-size:25px; 
+            margin-bottom:40px;
+        }
+
+        .white-bg-pnt{
+            background-color:white; 
+            position:relative; 
+            top:50px;
+        }
+
+        .ex2{
+            position:relative;
+            top:-150px;
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .subex2{
+            background-color:#1c64bb; 
+            color:white; 
+            padding:30px 30px 10px; 
+            width:32%; 
+            border-radius:5px;
+        }
+
+        .btn-uq{
+            background-color:#2384c5; 
+            color:white; 
+            opacity:0.8; 
+            padding:8px 28px; 
+            border:none; 
+            border-radius:20px; 
+        }
+
+        .btn-uq:hover{
+            background-color:white;
+            color:blue;
+        }
+
+        .card-pnt{
+            width:65.84%;
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .card1{
+            text-align:center; 
+            width:31.4%;; 
+            height:350px; 
+            background-color:white; 
+            border-radius:12px; 
+            box-shadow:2px 2px 10px 4px rgba(90,90,90,0.1); 
+            padding:55px 25px; 
+            margin:50px 0 0;
+        }
+
+        .ic{
+            color:#18409f; 
+            font-size:20px; 
+            margin:0 0 20px;
+        }
+
+        .ex3{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .about-img{
+            width:43%; 
+            height:620px;
+        }
+
+        .about-txt{
+            width:50.9%; 
+            font-size:16.5px; 
+            margin:45px 40px 0 0;
+        }
+
+        .ic2-pnt{ 
+            display:flex; 
+            justify-content:space-between;
+        }
+
+        .ic2{
+            font-size:65px; 
+            color:#1c64bb; 
+            padding:16px; 
+            border:2px solid #86d0df; 
+            border-radius:50%; 
+            margin-right:20px;
+        }
+
+        .ic2-pnt:hover .ic2{
+            background-color:#18409f;
+            padding:17px;
+            border:none;     
+            color:white;
+        }
+
+        .ic3{
+            position:relative;
+            bottom:25px;
+            color:white; 
+            font-size:50px; 
+            border-radius:50%; 
+            background-color:#1c64bb; 
+            padding:10px;
+        }
+
+        .ex-ch2{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .sub-ch{
+            background-color:white; 
+            padding:0 0 30px;
+            white-space:nowrap; 
+            text-align:center;
+            line-height:10px;
+            width:24%;
+            margin-bottom:50px;
+        }
+
+        .flex3-pnt{  
+            text-align:center;
+        }
+
+        .flex3{
+            width:32%;
+            text-align:center;
+            font-size:14px;
+            padding:80px 20px;
+            border:1px solid #c9ced5;
+            margin-bottom:2%;
+        }
+
+        .flex3:hover{
+            background-color:#276cc5;
+            color:white;
+        }
+
+        .flex3:hover h3{
+            color:white !important;
+        }
+
+        .ic4{
+            background-color:#276cc5; 
+            color:white; 
+            font-size:70px; 
+            padding:20px; 
+            border-radius:6px; 
+            box-shadow:-9px -9px 0 0 rgba(39,108,197,0.3);
+        }
+
+        .flex3:hover .ic4{
+            background-color:white !important;
+            color:#276cc5 !important;
+            box-shadow:-9px -9px 0 0 rgba(255,255,255,0.4) !important;
+        }
+
+        .form{
+            width:32%;
+            margin-bottom:2%;
+            outline-color:blue;
+            padding:10px;
+            border:1px solid #b0b4b9;
+        }
+
+        .dpmt-pnt{ 
+            margin-bottom:100px;
+        }
+
+        .dpmt-ch{
+            width:99.8%; 
+            padding:10px 0; 
+            border-right:2px solid #c2c5e6;
+        }
+
+        .id:hover .dpmt-ch, .id:active .dpmt-ch{
+            border-color:blue;
+        }
+
+        .doc-pnt{
+            margin-bottom:30px;
+        }
+
+        .flex4{
+            width:49%; 
+            padding:30px 20px 5px 30px; 
+            display:flex; 
+            justify-content:space-between;
+            border-radius:10px;
+            box-shadow:3px 3px 8px 6px rgba(220,220,250,0.2);
+            margin-bottom:2%;
+        }
+
+        .doc-img{
+            overflow:hidden; 
+            width:30%; 
+            height:150px; 
+            border-radius:50%
+        }
+
+        .img-trans{
+            border-radius:50%; 
+            object-fit:contain;
+            transition:transform 0.3s;
+        }
+
+        .ic5{
+            font-size:32px; 
+            color:white; 
+            background-color:#a6aef1; 
+            border-radius:50px; 
+            padding:8px; 
+            margin-right:5px;
+        }
+
+        .ic5:hover{
+            background-color:blue !important;
+        }
+
+        .flex4:hover .img-trans{
+            transform:scale(1.1,1.1);
+        }
+
+        .d-que{
+            content:'?';
+            display:inline-block;
+            font-weight:bold;
+            text-align:center;
+            font-size:1em;
+            line-height:0.8em;
+            border-radius:50%;
+            padding:0.13em 0.2em 0.09em 0.2em;
+            color:#6491e5;
+            border:2px solid #6491e5;
+            margin-right:5px;
+        }
+
+        .dh3{
+            width:80%;
+            margin:auto;
+            background-color:white; 
+            border-radius:5px; 
+            padding:25px;
+            margin-bottom:15px;
+        }
+
+        .dd3{
+            display:none;
+            padding-top:20px;
+        }
+
+        .dh3:hover .dd3{
+            display:block !important;
+        }
+
+        .dh3:hover .arrow-hd{
+            transform:rotateX(180deg);
+            color:blue;
+        }
+
+        .arrow-hd{
+            float:right;
+            transition:rotate;
+        }
+
+        .flex5{ 
+            display:flex; 
+            justify-content:space-between; 
+            padding:10px 0 90px;
+        }
+
+        .flex5-ch{
+            display:flex; 
+            justify-content:space-between; 
+            width:49.9%;
+        }
+
+        .flex5-ch2{
+            display:flex; 
+            justify-content:space-between; 
+            width:100%;
+        }
+
+        .carousel1-img{
+            width:15%; 
+            height:36%; 
+            position:relative; 
+            top:40px; 
+            left:43px; 
+            object-fit:cover; 
+            border-radius:3px;
+        }
+
+        .carousel1-div{
+            width:85%;
+            position:relative;
+            top:8px; 
+            border-radius:3px; 
+            box-shadow:2px 2px 24px 4px rgba(0,0,30,0.05); 
+            padding:40px 35px 40px 60px;
+        }
+
+        .carou2{
+            display:none;
+        }
+
+        .carousel2-img{
+            width:9%; 
+            height:30%; 
+            position:relative; 
+            top:40px; 
+            left:30px; 
+            object-fit:cover; 
+            border-radius:3px;
+        }
+
+        .carousel2-div{
+            width:90%; 
+            position:relative;
+            top:8px;
+            right:20px;
+            border-radius:3px; 
+            box-shadow:2px 2px 24px 4px rgba(0,0,30,0.05); 
+            padding:40px 35px 40px 60px;
+        }
+
+        .gallery-pnt{
+            display:flex; 
+            justify-content:space-between; 
+            flex-wrap:wrap; 
+            padding:0 10px;
+        }
+
+        .gallery{
+            width:24.7%;
+            height:240px; 
+            overflow:hidden; 
+            margin-bottom:0.4%;
+        }
+
+        .img-gal{
+            object-fit:cover;
+            height:100%;
+            transition:transform 0.5s;
+        }
+
+        .gallery:hover .img-gal{
+            transform:scale(1.1,1.1);
+        }
+
+        .btm-form{
+            display:flex; 
+            justify-content:space-between;
+            flex-wrap:wrap; 
+            margin-bottom:40px;
+        }
+
+        .btm-form-ch1{
+            width:32.5%;
+        }
+
+        .btm-form-ch2{
+            width:65%; 
+            text-align:center; 
+            margin-bottom:15px;
+        }
+
+        .form2{
+            width:48%;
+            margin-bottom:4%;
+            outline-color:blue;
+            padding:10px;
+            border:1px solid #b0b4b9;
+        }
+        
+        .foot1{
+            display:flex; 
+            justify-content:space-between;
+            flex-wrap:wrap; 
+            font-size:15px;
+            padding:55px 0;
+        }
+
+        .foot1-ch{
+            border:1px solid #8cb9ef; 
+            border-radius:25px; 
+            display:flex; 
+            justify-content:space-between; 
+            padding-left:5px;
+        }
+
+        .subscribe-btn{
+            background-color:#1c64bb; 
+            width:30%; 
+            height:100%; 
+            color:white; 
+            padding:8px 20px; 
+            z-index:2; 
+            border-radius:30px;
+        }
+
+        .foot2{
+            display:flex; 
+            justify-content:space-between; 
+            padding:14px 0 20px;
+        }
+
+        .ic6{
+            position:relative; 
+            bottom:9px; 
+            color:#1c64bb; 
+            font-size:45px; 
+            background-color:#e2f7f6; 
+            border-radius:50%; 
+            padding:12px; 
+            margin-right:10px;
+        }
+
+        .ic6:hover{
+            background-color:blue;
+            color:white;
+        }
+
+        .ic7{
+            color:white; 
+            background-color:#1c64bb; 
+            font-size:35px; 
+            padding:10px; 
+            border-radius:50%;
+            margin-left:5px;
+        }
+
+        .ic7:hover{
+            background-color:blue;
+        }
+
+        @media screen and (max-width:1200px) {
+            .sub-width{
+                width:90%;
+            }
+
+            .subex2{
+                width:31.5%;
+                height:840px;
+            }
+
+            .card-pnt{
+                width:66%;
+                margin:15px 0 0;
+            }
+
+            .card1{
+                width:100%;
+                height:250px;
+                margin:25px 0 0;
+            }
+
+            .about-img{
+                width:50%;
+                height:650px;
+            }
+
+            .about-txt{
+                width:44%;
+            }
+
+            .flex3{
+                padding:75px 5px;
+            }
+
+            .doc-img{
+                width:30%; 
+                height:125px;
+            }
+
+            .dh3{
+                width:100%;
+            }
+
+            .carou1{
+                display:none;
+            }
+
+            .carou2{
+                display:block;
+            }
+
+            .subscribe-btn{
+                width:35%;
+            }
+        }
+
+        @media screen and (max-width:1050px) {
+            .about-img{
+                height:720px;
+            }
+        }
+
+        @media screen and (max-width:1020px) {
+            .fx-img{
+                position:absolute;
+            }
+        }
+
+        @media screen and (max-width:995px) {
+            .fx-img{
+                height:800px;
+            }
+
+            .welc{
+                font-size:30px;
+                margin-bottom:5px;
+            }
+
+            .welc2{
+                font-size:18px; 
+                margin-bottom:70px;
+            }
+
+            .ex2{
+                position:relative;
+                top:0px;
+                margin:160px 0 80px;
+            }
+
+            .foot1{
+                padding:55px 10px;
+            }
+
+            .foot2{
+                padding:14px 10px 20px;
+            }
+
+        }
+
+        @media screen and (max-width:991px) {
+            .mq1{
+                display:none;
+            }
+
+            .ex2{
+                margin:auto;
+                margin-top:160px;
+                margin-bottom:80px;
+            }
+
+            .subex2{
+                width:100%;
+                height:320px;
+            }
+
+            .card-pnt{
+                width:100%;
+                margin:0 0 0;
+            }
+
+            .card1{
+                width:100%;
+                height:250px;
+                margin:25px 0 0;
+            }
+
+            .about-img{
+                width:100%;
+                height:500px;
+            }
+
+            .about-txt{
+                width:100%;
+                padding:10px;
+            }
+
+            .ic2-pnt{
+                width:86%;
+                white-space:nowrap;
+            }
+
+            .sub-ch{
+                width:48%;
+            }
+
+            .flex3{
+                width:48%;
+                margin-bottom:4%;
+            }
+
+            .flex4{
+                width:100%;
+                height:250px;
+                margin-bottom:25px;
+            }
+
+            .doc-img{
+                width:29%; 
+                height:187px;
+            }
+
+            .carousel2-img{
+                width:12%; 
+                height:29%;
+                left:26px;
+            }
+
+            .gallery-pnt{
+                justify-content:initial;
+                padding:0 6px 0 10px;
+            }
+
+            .gallery{
+                width:32.9%;
+                margin-bottom:0.35%;
+                margin-right:0.35%;
+            }
+
+            .btm-form-ch1{
+                width:100%;
+                margin-bottom:20px;
+            }
+
+            .btm-form-ch2{
+                width:100%;
+            }
+
+            .foot1-mq{
+                margin-bottom:40px;
+            }
+
+            .foot1-mq, .foot1-mq2{
+                width:50% !important;
+            }
+
+            .foot1-sub-mq{
+                padding-left:30px;
+            }
+        }
+
+        @media screen and (max-width:860px) {
+            .ic2-pnt{
+                width:100%;
+                white-space:normal;
+            }
+        }
+
+        @media screen and (max-width:767px) {
+            .sub-ch, .flex3{
+                width:100%;
+            }
+
+            .form{
+                width:100%;
+                margin-bottom:25px;
+            }
+
+            .flex4{
+                height:230px;
+            }
+
+            .doc-img{
+                width:30%; 
+                height:140px;
+            }
+
+            .carousel2-div{
+                width:100%;
+                margin:auto;
+                right:0;
+            }
+        }
+    </style>
+    </head>
+<body>
+    <div id="home" style="background-image:linear-gradient(white,white,white,#f8f8ff);">
+        <div class="flex container">
+            <div>
+                <a href="#">
+                    <i class="far fa-envelope" style="color:blue;"></i>
+                    <span style="margin-right:10px;">contact@example.com</span>
+                </a>
+                <i class="fas fa-smartphone" style="color:blue; padding-right:3px;"></i>
+                <span>+1 5589 55488 55</span>
+            </div>
+            <div class="mq1">
+                <a href="#"> <i class="fab fa-twitter" style="margin-left:10px;"></i> </a>
+                <a href="#"> <i class="fab fa-facebook" style="margin-left:10px;"></i> </a>
+                <a href="#"> <i class="fab fa-instagram" style="margin-left:10px;"></i> </a>
+                <a href="#"> <i class="fab fa-in" style="margin-left:10px;"></i> </a>
+            </div>
+        </div>
+    </div>
+    
+    <header class="headboy">
+        <nav class="navbar navbar-expand-lg navbar-light nav-width container">
+            <div class="container-fluid d-flex">
+                <a href="#" class="navbar-brand"> <h1 style="font-size:30px; color:#092125;">Medilab</h1> </a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#topnav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div id="topnav" class="collapse navbar-collapse justify-content-end">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home"> <span class="sp1">home</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about"> <span class="sp1">about</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services"> <span class="sp1">services</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#departments"> <span class="sp1">departments</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#doctors"> <span class="sp1">doctors</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#doctors"> <span class="sp1">drop down</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacts"> <span class="sp1">contacts</span> </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"> <span class="btn" style="background-color:#1c64bb; color:white; font-size:14px; padding:5px 23px; outline:none; border-radius:30px;">
+                                Make an Appointment
+                            </span> </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section>
+    <div class="fx-img">
+        <img src="../Images/hero-bg.jpg" alt="image 1" width="100%" height="600px" style="object-fit:cover;">
+    </div>
+
+    <div class="container ex">
+        <div class="welc"> <b>WELCOME TO MEDILAB</b> </div>
+        <div class="welc2">We are team of talented designers making websites with bootstrap</div>
+        <a href="3"> <span class="btn" style="background-color:#1c64bb; color:white; padding:12px 35px; border-radius:30px; position:relative; bottom:15px; margin-bottom:150px;">GET STARTED</span> </a>
+    </div>
+    </section>
+    
+    <div class="white-bg-pnt">
+        <section> 
+        <div class="ex2 container">
+            <div class="subex2">
+                <h2 style="padding:0 0 25px; font-size:35px;"> <b>Why Choose Medilab?</b> </h2>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates quaerat maxime dignissimos accusantium, cupiditate 
+                    perspiciatis pariatur sit quisquam recusandae earum. Ab possimus dolore ipsam odit tempore animi dicta fugit vero.
+                    Lorem ipsum dolor sit amet consectetur.
+                </p>
+                <div style="text-align:center; padding:25px;">
+                    <a href="3"> <button type="button" class="btn-uq">Learn More ></button> </a>
+                </div>
+            </div>
+
+            <div class="card-pnt">
+                <div class="card1">
+                    <i class="fas fa-document ic"></i>
+                    <h2 style="font-size:22px; margin:0 0 30px;">Corporis voluptates sit</h2>
+                    <p style="margin-bottom:30px;">
+                        Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip
+                    </p>
+                </div>
+    
+                <div class="card1">
+                    <i class="fas fa-document ic"></i> 
+                    <h2 style="font-size:22px; margin:0 0 30px;">Ullamco laboris ladore pan</h2>
+                    <p style="margin-bottom:30px;">
+                        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                    </p>
+                </div>
+    
+                <div class="card1">
+                    <i class="fas fa-document ic"></i> 
+                    <h2 style="font-size:22px; margin:0 0 30px;">Labore consequatur</h2>
+                    <p style="margin-bottom:30px;">
+                        Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere
+                    </p>
+                </div>
+            </div>   
+        </div>
+        </section>
+
+        <section>
+        <div id="about" class="ex3">
+            <div class="about-img">
+                <img src="../Images/about.jpg" alt="docs-img" width="100%" height="100%" style="object-fit:cover;">
+            </div>
+
+            <div class="about-txt">
+                <h2 style="font-size:30px; margin-bottom:20px;"> <b>Enim quis est voluptatibus aliquid consequatur fugiat</b> </h2>
+                <span>Esse voluptas cumque vel exercitationem. Reiciendis est hic accusamus. Non ipsam et sed minima temporibus laudantium. Soluta voluptate sed facere corporis dolores excepturi. 
+                Libero laboriosam sint et id nulla tenetur. Suscipit aut voluptate.</span>
+                <div style="margin:40px 0 40px;">
+                    <div class="ic2-pnt">                       
+                        <i class="fas fa-fingerprint ic2"></i>
+                        <div>
+                            <a href="3"> <h3 style="font-size:20px;">Lorem Ipsum</h3> </a>
+                            <span style="font-size:14px;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin:0;">
+                    <div class="ic2-pnt">                       
+                        <i class="fas fa-gift ic2"></i>
+                        <div>
+                            <a href="3"> <h3 style="font-size:20px;">Nemo Elim</h3> </a>
+                            <span style="font-size:14px;">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin:40px 0 40px;">
+                    <div class="ic2-pnt">                       
+                        <i class="fab fa-react ic2"></i>
+                        <div>
+                            <a href="3"> <h3 style="font-size:20px;">Dina Pad</h3> </a>
+                            <span style="font-size:14px;">Explicabo est voluptatum asperiores consequatur magnam. Et veritatis odit. Sunt aut deserunt minus aut eligendi omnis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div style="width:100%; background-color:#f4f8ff; padding:70px 0 20px; margin:65px 0 65px;">
+            <div class="ex-ch2 container">
+                <div class="sub-ch">
+                    <i class="fa fa-doctor ic3"></i>
+                    <div style="font-size:36px; margin-bottom:25px;"> <b>85</b> </div> 
+                    <div style="font-size:14px;">Doctors</div>
+                </div>
+                <div class="sub-ch">
+                    <i class="far fa-hospital ic3" style="width:50px;"></i>
+                    <div style="font-size:36px; margin-bottom:25px;"> <b>18</b> </div> 
+                    <div style="font-size:14px;">Departments</div>
+                </div>
+                <div class="sub-ch">
+                    <i class="fa fa-conical-flask ic3"></i>
+                    <div style="font-size:36px; margin-bottom:25px;"> <b>12</b> </div> 
+                    <div style="font-size:14px;">Research Labs</div>
+                </div>
+                <div class="sub-ch">
+                    <i class="fa fa-badge ic3"></i>
+                    <div style="font-size:36px; margin-bottom:25px;"> <b>150</b> </div> 
+                    <div style="font-size:14px;">Awards</div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div class="flex3-pnt container">
+            <h2 id="services"> <b>Services</b> </h2>
+            <span style="color:#d8dbdf;">_________________</span> <br>
+            <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+            <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+            Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap; margin-bottom:30px;">
+                <div class="flex3">
+                    <i class="fa fa-heart ic4"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Lorem Ipsum</b> </h3> </a>
+                    <div>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</div>
+                </div>
+                <div class="flex3">
+                    <i class="fa fa-heart ic4"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Sed ut perspitiatice</b> </h3> </a>
+                    <div>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</div>
+                </div>
+                <div class="flex3">
+                    <i class="fa fa-heart ic4"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Magni Dolores</b> </h3> </a>
+                    <div>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</div>
+                </div>
+                <div class="flex3">
+                    <i class="fa fa-dna ic4" style="width:70px;"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Nemo Elim</b> </h3> </a>
+                    <div>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</div>
+                </div>
+                <div class="flex3">
+                    <i class="fa fa-heart ic4"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Dele Cardo</b> </h3> </a>
+                    <div>Quis consequatur saepe eligendi voluptatem consequatur dolor consequuntur</div>
+                </div>
+                <div class="flex3">
+                    <i class="fa fa-heart ic4"></i>
+                    <a href="3"> <h3 style="font-size:25px; margin:20px 0;"> <b>Divera Don</b> </h3> </a>
+                    <div>Modi nostrum vel laborum. Porro fugit error sit minus sapiente sit aspernatur</div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div style="width:100%; text-align:center; padding:60px 0; background-color:#f4f8ff; margin-bottom:80px;">
+            <div class="container">
+                <h2> <b>Make an Appointment</b> </h2>
+                <span style="color:#d8dbdf;">_________________</span> <br>
+                <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+                <form>
+                <div style="display:flex; justify-content:space-between; flex-wrap:wrap; width:100%;">
+                        <input type="text" name="text" class="form" placeholder="Your Name">
+                        <input type="email" name="email" class="form" placeholder="Your Email">
+                        <input list="tel" name="tel" class="form" placeholder="Your Phone">
+                        <datalist id="tel">
+                            <option value="345-67-952"></option>
+                        </datalist>
+                        <input type="text" name="text2" class="form" placeholder="Appointment Date">
+                        <select name="Department" class="form">
+                            <option value="d1">Select Department</option>
+                            <option value="d2">Department 1</option>
+                            <option value="d3">Department 2</option>
+                            <option value="d4">Department 3</option>
+                        </select>
+                        <select name="Doctors" class="form">
+                            <option value="doc1">Select Doctor</option>
+                            <option value="doc2">Doctor 1</option>
+                            <option value="doc3">Doctor 2</option>
+                            <option value="doc4">Doctor 3</option>
+                        </select>
+                        <textarea name="message" placeholder="Message (Optional)" style="width:100%; height:150px; padding:10px; border:1px solid #b0b4b9; resize:vertical; margin-bottom:30px;"></textarea>
+                </div>
+                </form>
+                <a href="3"> <span class="btn" style="background-color:#1c64bb; color:white; padding:12px 35px; border-radius:30px;">Make an Appointment</span> </a>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div class="dpmt-pnt container">
+            <div style="text-align:center;">
+            <h2 id="departments"> <b>Departments</b> </h2>
+                <span style="color:#d8dbdf;">_________________</span> <br>
+                <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+                <div style="width:25%;">
+                    <a href="Cardiology.html" class="id" target="display-box1"> <div class="dpmt-ch"> <b>Cardiology</b> </div> </a>
+                    <a href="Neurology.html" class="id" target="display-box1"> <div class="dpmt-ch"> <b>Neurology</b> </div> </a>
+                    <a href="Hepatology.html" class="id" target="display-box1"> <div class="dpmt-ch"> <b>Hepatology</b> </div> </a>
+                    <a href="Pediatrics.html" class="id" target="display-box1"> <div class="dpmt-ch"> <b>Pediatrics</b> </div> </a>
+                    <a href="Eye Care.html" class="id" target="display-box1"> <div class="dpmt-ch"> <b>Eye Care</b> </div> </a>
+                </div>
+                <iframe src="Cardiology.html" name="display-box1" style="width:75%;"></iframe>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div class="doc-pnt container">
+            <div style="text-align:center;">
+                <h2 id="doctors"> <b>Doctors</b> </h2>
+                    <span style="color:#d8dbdf;">_________________</span> <br>
+                    <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                    <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                    Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+            </div>
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap;">
+                <div class="flex4">
+                    <div class="doc-img">
+                        <img src="../Images/doctors/doctors-1.jpg" class="img-trans" width="100%" height="100%" alt="doc img">
+                    </div>
+                    <div style="width:65%;">
+                        <h3 style="font-size:20px;"> <b>Walter White</b> </h3>
+                        Chief Medical Officer <br>
+                        <div style="color:#1adeef; position:relative; bottom:8px;">_______</div> <br>
+                        <span style="font-size:15px; position:relative; bottom:26px;">Explicabo voluptatem mollitia et repellat qui dolorum quasi</span> <br>
+                        <div style="position:relative; bottom:14px;">
+                            <a href="3"> <i class="fab fa-twitter ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-facebook ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-instagram ic5" style="width:32px;"></i> </a>
+                            <a href="3"> <i class="fab fa-in ic5"></i> </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex4">
+                    <div class="doc-img">
+                        <img src="../Images/doctors/doctors-2.jpg" class="img-trans" width="100%" height="100%" alt="doc img">
+                    </div>
+                    <div style="width:65%;">
+                        <h3 style="font-size:20px;"> <b>Sarah Johnson</b> </h3>
+                        Anesthesiologist <br>
+                        <div style="color:#1adeef; position:relative; bottom:8px;">_______</div> <br>
+                        <span style="font-size:15px; position:relative; bottom:26px;">Aut maiores voluptates amet et quis praesentium qui senda para</span> <br>
+                        <div style="position:relative; bottom:14px;">
+                            <a href="3"> <i class="fab fa-twitter ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-facebook ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-instagram ic5" style="width:32px;"></i> </a>
+                            <a href="3"> <i class="fab fa-in ic5"></i> </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex4">
+                    <div class="doc-img">
+                        <img src="../Images/doctors/doctors-3.jpg" class="img-trans" width="100%" height="100%" alt="doc img">
+                    </div>
+                    <div style="width:65%;">
+                        <h3 style="font-size:20px;"> <b>William Anderson</b> </h3>
+                        Cardiology <br>
+                        <div style="color:#1adeef; position:relative; bottom:8px;">_______</div> <br>
+                        <span style="font-size:15px; position:relative; bottom:26px;">Quisquam facilis cum velit laborum corrupti fuga rerum quia</span> <br>
+                        <div style="position:relative; bottom:14px;">
+                            <a href="3"> <i class="fab fa-twitter ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-facebook ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-instagram ic5" style="width:32px;"></i> </a>
+                            <a href="3"> <i class="fab fa-in ic5"></i> </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex4">
+                    <div class="doc-img">
+                        <img src="../Images/doctors/doctors-4.jpg" class="img-trans" width="100%" height="100%" alt="doc img">
+                    </div>
+                    <div style="width:65%;">
+                        <h3 style="font-size:20px;"> <b>Amanda Jepson</b> </h3>
+                        Neurosurgeon <br>
+                        <div style="color:#1adeef; position:relative; bottom:8px;">_______</div> <br>
+                        <span style="font-size:15px; position:relative; bottom:26px;">Dolorum tempora officiis odit laborum officiis et et accusamus</span> <br>
+                        <div style="position:relative; bottom:14px;">
+                            <a href="3"> <i class="fab fa-twitter ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-facebook ic5"></i> </a>
+                            <a href="3"> <i class="fab fa-instagram ic5" style="width:32px;"></i> </a>
+                            <a href="3"> <i class="fab fa-in ic5"></i> </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div style="width:100%; background-color:#eaebf4; padding:50px 0; margin-bottom:80px;">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2> <b>Frequently Asked Questions</b> </h2>
+                        <span style="color:#d8dbdf;">_________________</span> <br>
+                        <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                        <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                        Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+                </div>
+            </div>
+            <div class="container">
+                    <div  class="dh3">
+                        <div class="d-que">?</div>
+                        <a href="3"> <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit?</span> </a>
+                        <span class="arrow-hd"> &#8964; </span>
+                        <div class="dd3">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor 
+                            purus non.
+                        </div>
+                    </div>
+                    <div  class="dh3">
+                        <div class="d-que">?</div>
+                        <a href="3"> <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit?</span> </a>
+                        <span class="arrow-hd"> &#8964; </span>
+                        <div class="dd3">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor 
+                            purus non.
+                        </div>
+                    </div>
+                    <div  class="dh3">
+                        <div class="d-que">?</div>
+                        <a href="3"> <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit?</span> </a>
+                        <span class="arrow-hd"> &#8964; </span>
+                        <div class="dd3">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor 
+                            purus non.
+                        </div>
+                    </div>
+                    <div  class="dh3">
+                        <div class="d-que">?</div>
+                        <a href="3"> <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit?</span> </a>
+                        <span class="arrow-hd"> &#8964; </span>
+                        <div class="dd3">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor 
+                            purus non.
+                        </div>
+                    </div>
+                    <div  class="dh3">
+                        <div class="d-que">?</div>
+                        <a href="3"> <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit?</span> </a>
+                        <span class="arrow-hd"> &#8964; </span>
+                        <div class="dd3">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor 
+                            purus non.
+                        </div>
+                    </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div id="demo" class="carousel slide carou1" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active bg-primary"></li>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="4" class="bg-primary"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="flex5 container">
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-1.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5;">Ceo & Founder</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-2.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Sarah Wilsson</b> </div>
+                                <div style="opacity:0.5;">Designer</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-2.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5;">Ceo & Founder</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-3.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Sarah Wilsson</b> </div>
+                                <div style="opacity:0.5;">Designer</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div  class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-3.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5;">Ceo & Founder</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-4.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Sarah Wilsson</b> </div>
+                                <div style="opacity:0.5;">Designer</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-4.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5;">Ceo & Founder</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-5.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Sarah Wilsson</b> </div>
+                                <div style="opacity:0.5;">Designer</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-5.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5;">Ceo & Founder</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                        <div class="flex5-ch">
+                            <img src="../Images/testimonials/testimonials-1.jpg" alt="people img" class="carousel1-img">
+                            <div class="carousel1-div">
+                                <div style="font-size:18px;"> <b>Sarah Wilsson</b> </div>
+                                <div style="opacity:0.5;">Designer</div>
+                                <div style="padding-bottom:10px;">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                </div>
+                                Lorem ipsum dolor sit amet consectetur.
+                                <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--
+            <button type="button" class="carousel-control-prev" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button type="button" class="carousel-control-next" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+            -->
+        </div>
+
+
+        <div id="demo" class="carousel slide carou2" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active bg-primary"></li>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3" class="bg-primary"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="4" class="bg-primary"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="flex5 container">
+                        <div class="flex5-ch2">
+                            <img src="../Images/testimonials/testimonials-1.jpg" alt="people img" class="carousel2-img">
+                            <div class="carousel2-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5; margin-bottom:15px;">Ceo & Founder</div>
+                                <div style="line-height:30px; padding-bottom:50px">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                    Lorem ipsum dolor sit amet consectetur.
+                                    <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                                </div>
+                            </div>
+                        </div>                   
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch2">
+                            <img src="../Images/testimonials/testimonials-2.jpg" alt="people img" class="carousel2-img">
+                            <div class="carousel2-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5; margin-bottom:15px;">Ceo & Founder</div>
+                                <div style="line-height:30px; padding-bottom:50px">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                    Lorem ipsum dolor sit amet consectetur.
+                                    <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div  class="flex5-ch2">
+                            <img src="../Images/testimonials/testimonials-3.jpg" alt="people img" class="carousel2-img">
+                            <div class="carousel2-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5; margin-bottom:15px;">Ceo & Founder</div>
+                                <div style="line-height:30px; padding-bottom:50px">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                    Lorem ipsum dolor sit amet consectetur.
+                                    <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch2">
+                            <img src="../Images/testimonials/testimonials-4.jpg" alt="people img" class="carousel2-img">
+                            <div class="carousel2-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5; margin-bottom:15px;">Ceo & Founder</div>
+                                <div style="line-height:30px; padding-bottom:50px">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                    Lorem ipsum dolor sit amet consectetur.
+                                    <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="flex5 container">
+                        <div class="flex5-ch2">
+                            <img src="../Images/testimonials/testimonials-5.jpg" alt="people img" class="carousel2-img">
+                            <div class="carousel2-div">
+                                <div style="font-size:18px;"> <b>Saul Goodman</b> </div>
+                                <div style="opacity:0.5; margin-bottom:15px;">Ceo & Founder</div>
+                                <div style="line-height:30px; padding-bottom:50px">
+                                    <span style="font-size:16px; color:#c7e2f5">&ldquo;</span>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, voluptas? Dolorum ut nisi sint nobis similique dolore.
+                                    Lorem ipsum dolor sit amet consectetur.
+                                    <span style="font-size:16px; color:#c7e2f5; transform:rotate(180deg);">"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="carousel-control-prev" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button type="button" class="carousel-control-next" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        
+        </div>
+        </section>
+
+        <section>
+        <div style="width:100%; margin:90px 0 100px">
+            <div class="container" style="text-align:center;">
+                <h2 id="departments"> <b>Gallery</b> </h2>
+                    <span style="color:#d8dbdf;">_________________</span> <br>
+                    <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                    <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                    Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+            </div>
+            <div class="gallery-pnt">
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-1.jpg"> <img src="../Images/gallery/gallery-1.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-2.jpg"> <img src="../Images/gallery/gallery-2.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-3.jpg"> <img src="../Images/gallery/gallery-3.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-4.jpg"> <img src="../Images/gallery/gallery-4.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-5.jpg"> <img src="../Images/gallery/gallery-5.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-6.jpg"> <img src="../Images/gallery/gallery-6.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-7.jpg"> <img src="../Images/gallery/gallery-7.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+                <div class="gallery">
+                    <a href="../Images/gallery/gallery-8.jpg"> <img src="../Images/gallery/gallery-8.jpg" alt="gallery img" class="img-gal img-fluid" width="100%"> </a>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section>
+        <div style="width:100%;">
+            <div class="container" style="text-align:center;">
+                <h2 id="contacts"> <b>Contact</b> </h2>
+                    <span style="color:#d8dbdf;">_________________</span> <br>
+                    <span style="position:relative; bottom:52px; color:#5397f0; font-size:37px;"> <b>___</b> </span> <br>
+                    <span style="position:relative; bottom:40px;">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. 
+                    Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</span> <br>
+            </div>
+            <iframe src="https://www.medilab.com" frameborder="0" width="100%" height="370px" style="margin-bottom:50px;"></iframe>
+            <div class="btm-form container">
+                <div class="btm-form-ch1">
+                    <div style="margin-bottom:30px;">
+                        <i class="fas fa-map-marker-alt ic6" style="width:45px; bottom:30px;"></i>
+                        <div style="display:inline-block;">
+                            <span style="font-size:24px;"> <b>Location:</b> </span> <br>
+                            <span style="font-size:15px;">A108 Adam Street, New York, NY <br> 535022</span>
+                        </div>
+                    </div>
+                    <div style="margin-bottom:30px;">
+                        <i class="far fa-envelope ic6"></i>
+                        <div style="display:inline-block;">
+                            <span style="font-size:24px;"> <b>Email:</b> </span> <br>
+                            <span style="font-size:15px;">info@example.com</span>
+                        </div>
+                    </div>
+                    <div style="margin-bottom:30px;">
+                        <i class="far fa-map-marker ic6"></i>
+                        <div style="display:inline-block;">
+                            <span style="font-size:24px;"> <b>Call:</b> </span> <br>
+                            <span style="font-size:15px;">+1 5589 55488 55s</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="btm-form-ch2">
+                    <div style="display:flex; justify-content:space-between; flex-wrap:wrap; margin-bottom:20px;">
+                        <input type="text" placeholder="Your Name" class="form2">
+                        <input type="text" placeholder="Your Email" class="form2">
+                        <input type="text" placeholder="Subject" class="form2" style="width:100%;">
+                        <textarea name="message2" id="m2" class="form2" rows="5" placeholder="message" style="width:100%; resize:vertical;"></textarea>
+                    </div>
+                    <a href="3"> 
+                        <span class="btn" style="background-color:#1c64bb; color:white; padding:12px 35px; border-radius:30px; position:relative; bottom:15px;">Send Message</span> 
+                    </a>
+                </div>
+            </div>
+        </div>
+        </section>
+        
+        <section>
+        <div style="width:100%; box-shadow:0 2px 16px 4px rgba(150,150,200,0.1);">
+            <div class="foot1 container">
+                <div class="foot1-mq" style="width:25%; padding-right:40px;">
+                    <h2 style="font-size:30px;">Medilab</h2>
+                    <p>A108 Adam Street <br> New York, NY 535022 <br> United States</p>
+                    <p>
+                        <span style="opacity:0.7;"> <b>Phone:</b> </span> +1 5589 55488 55 <br> 
+                        <span style="opacity:0.7;"> <b>Email:</b> </span> info@example.com
+                    </p>
+                </div>
+                <div class="foot1-mq foot1-sub-mq" style="width:15%; line-height:35px;">
+                    <span style="font-size:17px;"> <b>Useful Links</b> </span> <br>
+                    <a href="#"> <span style="color:blue;">></span> Home </a> <br>
+                    <a href="#about"> <span style="color:blue;">></span> About us </a> <br>
+                    <a href="#services"> <span style="color:blue;">></span> Services </a> <br>
+                    <a href="#"> <span style="color:blue;">></span> Terms of services </a> <br>
+                    <a href="#"> <span style="color:blue;">></span> privacy policy </a> <br>
+                    
+                </div>
+                <div class="foot1-mq2" style="width:20%; line-height:35px;">
+                    <span style="font-size:17px;"> <b>Our Services</b> </span> <br>
+                    <a href="3"> <span style="color:blue;">></span> Web Design </a> <br>
+                    <a href="3"> <span style="color:blue;">></span> Web Development </a> <br>
+                    <a href="3"> <span style="color:blue;">></span> Product Management </a> <br>
+                    <a href="3"> <span style="color:blue;">></span> Marketing </a> <br>
+                    <a href="3"> <span style="color:blue;">></span> Graphic Design </a> <br>
+                </div>
+                <div class="foot1-mq2" style="width:35%; padding-left:30px;">
+                    <div style="font-size:17px; margin-bottom:12px;"> <b>Join Our Newsletter</b> </div>
+                    <div style="margin-bottom:30px;">Tamen quem nulla quae legam multos aute sint culpa legam noster magna</div>
+                    <div class="foot1-ch">
+                        <input type="text" style="width:70%; height:100%; border:none; position:relative; top:9px;">
+                        <span class="btn subscribe-btn">Subscribe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <footer>
+        <div style="width:100%; background-color:#f7fafd; margin-top:6px;">
+            <div class="foot2 container">
+                <div>
+                    © Copy<span style="font-size:15px;">right <b>Medilab.</b> </span> All Rights Reserved <br>
+                    <span style="font-size:14px;">Designed by <a href="3"> <span style="color:blue;">BootstrapMade</span> </a> </span>
+                </div>
+                <div style="position:relative; top:5px;">
+                    <a href="3"> <i class="fab fa-twitter ic7"></i> </a>
+                    <a href="3"> <i class="fab fa-facebook ic7"></i> </a> 
+                    <a href="3"> <i class="fab fa-instagram ic7" style="width:35px;"></i> </a>
+                    <a href="3"> <i class="fab fa-scype ic7"></i> </a>
+                    <a href="3"> <i class="fab in ic7"></i> </a>
+                </div>
+            </div>
+        </div>
+        </footer>
+
+    </div>
+
+    <script src="../../../Frameworks & etc/fontawesome/js/all.min.js"> </script>
+    <script src="../../../Frameworks & etc/boostrap_5/js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>
